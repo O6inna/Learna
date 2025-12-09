@@ -1,0 +1,12 @@
+import { Types } from 'mongoose'
+
+export interface IPlainUser {
+  _id: Types.ObjectId;
+  firstname: string;
+  lastname:string
+  email: string;
+  role:string
+  password: string;
+  createdAt: Date;
+  updatedAt: Date;
+}
